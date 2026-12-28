@@ -1,0 +1,9 @@
+{
+  "name": "portsplan",
+  "displayName": "PORTSPLAN",
+  "version": "1.0.0",
+  "description": "Look up vessel port calls and work history from your PORTSPLAN account. PORTSPLAN 계정으로 선박 입출항과 작업 이력을 조회합니다. Read-only.",
+  "author": { "name": "HullWiper Korea", "url": "https://portsplan.com" },
+  "privacyPolicyUrl": "https://app.portsplan.com/policy/privacy",
+  "license": "UNLICENSED"
+}

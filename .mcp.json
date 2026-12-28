@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "portsplan": {
+      "type": "http",
+      "url": "https://app.portsplan.com/mcp"
+    }
+  }
+}
